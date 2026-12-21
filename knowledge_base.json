@@ -1,0 +1,14 @@
+{
+    "charging": {
+        "cause": "Possible charger or battery issue",
+        "solution": "Check manufacturer charging instructions"
+    },
+    "slow": {
+        "cause": "Too many running applications",
+        "solution": "Close unnecessary applications"
+    },
+    "overheating": {
+        "cause": "Possible cooling system issue",
+        "solution": "Stop using the device and seek professional support"
+    }
+}
